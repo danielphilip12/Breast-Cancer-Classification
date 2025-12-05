@@ -1,9 +1,11 @@
 # Breast-Cancer-Classification
 
 ## Problem Statement
-- Provide a brief background or context for your analysis. Explain why the data is relevant or interesting.
+- This is a dataset contianing information about breast cancer paitents, and whether their tumors were diagnosed as malignant or benign. 
 
-- Clearly state the purpose of your analysis. What are you aiming to achieve or communicate through this analysis? Who would this benefit?
+- The purpose of the analysis is to predict whether the breast cancer is malignant or benign. 
+
+NOTE: May need to rephrase the problem statement. 
 
 ## Data Dictionary
 Include a data dictionary to explain the meaning of each variable or field in the dataset. You can also link to an external data dictionary.
