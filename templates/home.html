@@ -51,13 +51,13 @@
               </div>
             </div>
             <div class="row">
-             <div class="col-6">
-                <label for="radius_mean" class="form-label text-light"
+              <div class="col-6">
+                <label for="perimeter_mean" class="form-label text-light"
                   >Perimeter Mean:</label
                 >
                 <input
                   type="number"
-                  name="radius_mean"
+                  name="perimeter_mean"
                   class="form-control"
                   min="0"
                   step="any"
@@ -65,12 +65,12 @@
                 />
               </div>
               <div class="col-6">
-                <label for="petal_width" class="form-label text-light"
-                  >Petal Width:</label
+                <label for="area_mean" class="form-label text-light"
+                  >Area Mean:</label
                 >
                 <input
-                  type="numbr"
-                  name="petal_width"
+                  type="number"
+                  name="area_mean"
                   class="form-control"
                   min="0"
                   step="any"
@@ -78,7 +78,92 @@
                 />
               </div>
             </div>
-
+            <div class="row">
+              <div class="col-6">
+                <label for="smoothness_mean" class="form-label text-light"
+                  >Smoothness Mean:</label
+                >
+                <input
+                  type="number"
+                  name="smoothness_mean"
+                  class="form-control"
+                  min="0"
+                  step="any"
+                  required
+                />
+              </div>
+              <div class="col-6">
+                <label for="compactness_mean" class="form-label text-light"
+                  >Compactness Mean:</label
+                >
+                <input
+                  type="number"
+                  name="compactness_mean"
+                  class="form-control"
+                  min="0"
+                  step="any"
+                  required
+                />
+              </div>
+            </div>
+            <div class="row">
+                <div class="col-6">
+                <label for="concavity_mean" class="form-label text-light"
+                  >Concavity Mean:</label
+                >
+                <input
+                  type="number"
+                  name="concavity_mean"
+                  class="form-control"
+                  min="0"
+                  step="any"
+                  required
+                />
+              </div>
+              <div class="col-6">
+                <label for="concave points_mean" class="form-label text-light"
+                  >Concave Points Mean:</label
+                >
+                <input
+                  type="number"
+                  name="concave points_mean"
+                  class="form-control"
+                  min="0"
+                  step="any"
+                  required
+                />
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-6">
+                <label for="symmetry_mean" class="form-label text-light"
+                  >Symmetry Mean:</label
+                >
+                <input
+                  type="number"
+                  name="symmetry_mean"
+                  class="form-control"
+                  min="0"
+                  step="any"
+                  required
+                />
+              </div>
+              <div class="col-6">
+                <label
+                  for="fractal_dimension_mean"
+                  class="form-label text-light"
+                  >Fractal Dimension Mean:</label
+                >
+                <input
+                  type="number"
+                  name="fractal_dimension_mean"
+                  class="form-control"
+                  min="0"
+                  step="any"
+                  required
+                />
+              </div>
+            </div>
             <br />
             <button type="submit" class="btn btn-success btn-lg col-12">
               Predict
@@ -94,15 +179,13 @@
               <p
                 class="card-text display-6 bg-success p-3 mb-2 rounded text-white"
               >
-                Predicted Species: {{prediction_test | capitalize }}
+                Predicted Diagnosis: {{prediction_test | capitalize }}
                 <!-- The predicted house value is ${{ prediction_test }} -->
               </p>
             </div>
             <div
               class="card-footer text-body-secondary card-subtitle text-body-secondary"
-            >
-              
-            </div>
+            ></div>
           </div>
           {% endif %}
         </div>
